@@ -1,0 +1,3 @@
+Agentic AI uses multiple agents collaborating to solve tasks.
+RAG systems retrieve information before generation.
+LangGraph enables stateful multi-agent orchestration.
